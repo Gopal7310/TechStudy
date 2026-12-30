@@ -19,7 +19,7 @@
     </div>
 
     <ul class="nav-links">
-        <li><a href="index.php">Home</a></li>
+        <li><a href="index.php">Homebsdk</a></li>
         <li><a href="courses.php">Courses</a></li>
         <li><a href="batches.php">Batches</a></li>
         <li><a href="#about">About</a></li>
