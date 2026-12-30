@@ -23,7 +23,7 @@
         <li><a href="courses.php">Courses</a></li>
         <li><a href="batches.php">Batches</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact">ContactNO</a></li>
         <a href="admin/login.php" class="btn btn-outline-primary">
     Admin Login
 </a>
