@@ -29,7 +29,7 @@ $course = $stmt->fetch(PDO::FETCH_ASSOC);
 
 if (!$course) {
     die("Course Not Found");
-}
+
 
 /* Batches */
 $batchStmt = $conn->prepare("
