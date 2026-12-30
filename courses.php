@@ -24,7 +24,11 @@ $courses = $conn
 <meta name="viewport"
       content="width=device-width, initial-scale=1.0">
 
+<<<<<<< HEAD
 <title>Courses - TechStudy- Logixcode</title>
+=======
+<title>Cour - TechStudy</title>
+>>>>>>> 3358761af27418905e73ca6ab6059950f754e489
 
 <link rel="stylesheet"
       href="assets/css/style.css">
@@ -33,7 +37,11 @@ $courses = $conn
 
 .course-page {
 
+<<<<<<< HEAD
+    padding: 1000px 8%;
+=======
     padding: 60px 8%;
+>>>>>>> eda54fa34296c28089ff0618412c72098aa0ae2e
 }
 
 .course-page-header {

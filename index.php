@@ -33,7 +33,7 @@
 
     <div class="nav-buttons">
         <!-- <a href="admin/login.php" class="btn ">Admin Login</a> -->
-        <a href="login.php" class="login-btn">Login</a>
+        <a href="login.php" class="login-btn">Login KRO sab</a>
         <a href="register.php" class="register-btn">Register</a>
 
     </div>
