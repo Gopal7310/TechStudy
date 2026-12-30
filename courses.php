@@ -25,10 +25,14 @@ $courses = $conn
       content="width=device-width, initial-scale=1.0">
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 <title>Courses - TechStudy- Logixcode</title>
 =======
 <title>Cour - TechStudy</title>
 >>>>>>> 3358761af27418905e73ca6ab6059950f754e489
+=======
+<title> - Study</title>
+>>>>>>> b5967c009afd5fb6543c9f02e7ce94b9033f1557
 
 <link rel="stylesheet"
       href="assets/css/style.css">
