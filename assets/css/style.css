@@ -437,14 +437,6 @@ footer {
 @media(max-width:500px) {
 
     .hero h1 {
-        font-size: 40px;
-    }
-
-    .hero-card {
-        width: 100%;
-    }
-
-    .feature-container {
-        grid-template-columns: 1fr;
+        font-siz
     }
 }
