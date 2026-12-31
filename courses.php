@@ -34,7 +34,7 @@ $courses = $conn
 .course-page {
 
 <<<<<<< HEAD
-    padding: 1000px 8%;
+    padding: 10000px 8%;
 =======
     padding: 60px 8%;
 >>>>>>> eda54fa34296c28089ff0618412c72098aa0ae2e
